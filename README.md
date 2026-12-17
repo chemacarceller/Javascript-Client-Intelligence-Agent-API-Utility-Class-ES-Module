@@ -1,1 +1,1 @@
-# Javascript-Client-Intelligence-Agent-API-Utility-Class
+# Javascript-Client-Intelligence-Agent-API-Utility-Class-ES-Module
