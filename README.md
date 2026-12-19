@@ -272,9 +272,15 @@ sequenceDiagram
     end
 ```
 
-==============================================================================================================
 
 
+
+===========================================================================================
+
+
+
+
+---
 # `IAgent` — Cliente JavaScript para Agentes de Inteligencia Artificial
 
 `IAgent` es una clase cliente en JavaScript (ES6+) diseñada para gestionar el ciclo de vida de una sesión con un agente de inteligencia artificial a través de un servidor proxy local. Su objetivo principal es abstraer las peticiones HTTP hacia el backend, gestionar el estado de la sesión y ocultar la dirección IP y el puerto real del servicio de IA en el lado del cliente.
